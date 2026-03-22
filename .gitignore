@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+reports/
+phishing_pot/
+venv/
+.env
